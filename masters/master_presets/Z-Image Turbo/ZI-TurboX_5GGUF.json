@@ -58,6 +58,6 @@
     "clip_downloads": {"Qwen_3_4b-Q6_K.gguf": "https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/support/Qwen_3_4b-Q6_K.gguf"},
     "lora_downloads": {
         "Z-Image/Z-Detail-Slider.safetensors": "https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/support/LoRAs/Z-Detail-Slider.safetensors",
-        "Z-Image/Z-Light-Slider": "https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/support/LoRAs/Z-Light-Slider.safetensors"
+        "Z-Image/Z-Light-Slider.safetensors": "https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/support/LoRAs/Z-Light-Slider.safetensors"
     }
 }
